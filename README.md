@@ -1,34 +1,52 @@
-# Hi, I'm Ravi 👋
-
-**Aspiring Software Developer | MCA background | Building practical projects**
-
-I'm developing my programming fundamentals and learning to build reliable, user-friendly software. This profile documents my progress through hands-on projects, practice exercises, and open-source tools.
-
-## What I'm learning
-
-| Area | Focus |
-| --- | --- |
-| Programming | Java, object-oriented programming, problem solving |
-| Frontend | HTML, CSS, JavaScript, React |
-| Backend | Node.js, Express, REST APIs |
-| Databases | SQL and database fundamentals |
-| Tools | Git, GitHub and IntelliJ IDEA |
-
-## Project roadmap
-
-| Project | Goal | Status |
-| --- | --- | --- |
-| Kanha Sweets | Build a bilingual sweets-shop web application with an online ordering workflow | In development |
-| Java practice | Build small programs and strengthen programming fundamentals | Learning |
-| Developer portfolio | Present projects, documentation and learning milestones | Planned |
-
-## Learning goals
-
-- Strengthen data structures and algorithms through regular practice.
-- Build full-stack applications and understand how their components work together.
-- Write clear documentation, test features and improve code quality.
-- Prepare for entry-level software development opportunities.
+<h1 align="center">Hi, I'm Ravi 👋</h1>
+<p align="center"><strong>Aspiring Software Developer · MCA Background</strong></p>
+<p align="center">Learning full-stack development, one practical project at a time.</p>
 
 ---
 
-Thanks for visiting my profile. Follow my repositories to see my learning progress.
+## About me
+
+I'm building a foundation in software development through programming practice and hands-on web projects. My goal is to develop useful applications, write maintainable code, and prepare for entry-level developer opportunities.
+
+## Technologies I'm learning
+
+| Area | Learning focus |
+| --- | --- |
+| Programming | Java, object-oriented programming, data structures and algorithms |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Node.js, Express, REST APIs |
+| Databases | SQL and database fundamentals |
+| Developer tools | Git, GitHub, IntelliJ IDEA |
+
+## Project portfolio
+
+### Kanha Sweets — Full-stack web application
+**In development**
+
+A bilingual sweets-shop website with a product catalog and an online ordering workflow. Planned stack: React and Node.js.
+
+### Java programming practice
+**Learning**
+
+Small programs covering Java fundamentals, OOP, problem solving and algorithms.
+
+### Developer portfolio website
+**Planned**
+
+A personal website presenting my projects, technical learning and development milestones.
+
+## Exploring open-source code
+
+- [ChaT-Zoid](https://github.com/ravikriintm/ChaT-Zoid) — a fork of a MERN-stack chat application, listed as a learning reference rather than an original project.
+
+## Learning roadmap
+
+- [ ] Strengthen Java and object-oriented programming
+- [ ] Practice data structures and algorithms
+- [ ] Build and test a full-stack application
+- [ ] Publish original projects with clear documentation
+- [ ] Deploy a personal portfolio website
+
+---
+
+<p align="center">Thanks for visiting! Explore my <a href="https://github.com/ravikriintm?tab=repositories">public repositories</a> to follow my progress.</p>
