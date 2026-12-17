@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ravi 👋
 
-<!--
-**ravikriintm/ravikriintm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Software Developer | MCA background | Building practical projects**
 
-Here are some ideas to get you started:
+I'm developing my programming fundamentals and learning to build reliable, user-friendly software. This profile documents my progress through hands-on projects, practice exercises, and open-source tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+
+| Area | Focus |
+| --- | --- |
+| Programming | Java, object-oriented programming, problem solving |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Node.js, Express, REST APIs |
+| Databases | SQL and database fundamentals |
+| Tools | Git, GitHub and IntelliJ IDEA |
+
+## Project roadmap
+
+| Project | Goal | Status |
+| --- | --- | --- |
+| Kanha Sweets | Build a bilingual sweets-shop web application with an online ordering workflow | In development |
+| Java practice | Build small programs and strengthen programming fundamentals | Learning |
+| Developer portfolio | Present projects, documentation and learning milestones | Planned |
+
+## Learning goals
+
+- Strengthen data structures and algorithms through regular practice.
+- Build full-stack applications and understand how their components work together.
+- Write clear documentation, test features and improve code quality.
+- Prepare for entry-level software development opportunities.
+
+---
+
+Thanks for visiting my profile. Follow my repositories to see my learning progress.
