@@ -25,17 +25,17 @@ I'm building a foundation in software development through programming practice a
 | Project | Description |
 | --- | --- |
 | **Hotel Reservation System** | Booking application designed for hourly rentals and room availability. [View interactive demo source](docs/projects/hotel-reservation/index.html). |
-| **COVID-19 Case Tracker** | React-based data visualization tool using external API integration to track global health statistics. |
-| **Rider Rahi On Wheels** | Branding project covering YouTube channel backgrounds, logos and cinematic video content. |
+| **COVID-19 Case Tracker** | Browser-based dashboard for synthetic data and public CSV import. [View demo source](docs/projects/covid-19-case-tracker/index.html). |
+| **Rider Rahi On Wheels** | Visual identity concept with logo, channel banner, poster and downloadable palette. [View demo source](docs/projects/rider-rahi/index.html). |
 
-These project summaries are based on my resume. The hotel reservation prototype now has a browser-based demo with simulated inventory and local booking storage; other source links or demos will be added when available.
+These projects are represented here by newly built educational prototypes, not verified original implementations. The hotel, case tracker and branding demos run in a browser.
 
 ### Current and planned projects
 
 ### Kanha Sweets — Full-stack web application
-**In development**
+**Frontend demo built**
 
-A bilingual sweets-shop website with a product catalog and an online ordering workflow. Planned stack: React and Node.js.
+A bilingual sweets-shop website with a fictional product catalog, search, category filters, cart and local order preview. [View demo source](docs/projects/kanha-sweets/index.html). A production backend is planned.
 
 ### Java programming practice
 **Learning**
