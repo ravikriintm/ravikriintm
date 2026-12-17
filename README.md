@@ -1,6 +1,7 @@
 <h1 align="center">Hi, I'm Ravi 👋</h1>
 <p align="center"><strong>Aspiring Software Developer · MCA Background</strong></p>
 <p align="center">Learning full-stack development, one practical project at a time.</p>
+<p align="center"><a href="https://ravikriintm.github.io/ravikriintm/">Visit my developer portfolio</a></p>
 
 ---
 
@@ -24,9 +25,9 @@ I'm building a foundation in software development through programming practice a
 
 | Project | Description |
 | --- | --- |
-| **Hotel Reservation System** | Booking application designed for hourly rentals and room availability. [View interactive demo source](docs/projects/hotel-reservation/index.html). |
-| **COVID-19 Case Tracker** | Browser-based dashboard for synthetic data and public CSV import. [View demo source](docs/projects/covid-19-case-tracker/index.html). |
-| **Rider Rahi On Wheels** | Visual identity concept with logo, channel banner, poster and downloadable palette. [View demo source](docs/projects/rider-rahi/index.html). |
+| **Hotel Reservation System** | Booking application designed for hourly rentals and room availability. [Live demo](https://ravikriintm.github.io/ravikriintm/projects/hotel-reservation/) · [Source code](docs/projects/hotel-reservation/index.html). |
+| **COVID-19 Case Tracker** | Browser-based dashboard for synthetic data and public CSV import. [Live demo](https://ravikriintm.github.io/ravikriintm/projects/covid-19-case-tracker/) · [Source code](docs/projects/covid-19-case-tracker/index.html). |
+| **Rider Rahi On Wheels** | Visual identity concept with logo, channel banner, poster and downloadable palette. [Live demo](https://ravikriintm.github.io/ravikriintm/projects/rider-rahi/) · [Source code](docs/projects/rider-rahi/index.html). |
 
 These projects are represented here by newly built educational prototypes, not verified original implementations. The hotel, case tracker and branding demos run in a browser.
 
@@ -35,7 +36,7 @@ These projects are represented here by newly built educational prototypes, not v
 ### Kanha Sweets — Full-stack web application
 **Frontend demo built**
 
-A bilingual sweets-shop website with a fictional product catalog, search, category filters, cart and local order preview. [View demo source](docs/projects/kanha-sweets/index.html). A production backend is planned.
+A bilingual sweets-shop website with a fictional product catalog, search, category filters, cart and local order preview. [Live demo](https://ravikriintm.github.io/ravikriintm/projects/kanha-sweets/) · [Source code](docs/projects/kanha-sweets/index.html). A production backend is planned.
 
 ### Java programming practice
 **Learning**
