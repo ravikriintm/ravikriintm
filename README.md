@@ -24,11 +24,11 @@ I'm building a foundation in software development through programming practice a
 
 | Project | Description |
 | --- | --- |
-| **Hotel Reservation System** | Booking application designed for hourly rentals and real-time room availability. |
+| **Hotel Reservation System** | Booking application designed for hourly rentals and room availability. [View interactive demo source](docs/projects/hotel-reservation/index.html). |
 | **COVID-19 Case Tracker** | React-based data visualization tool using external API integration to track global health statistics. |
 | **Rider Rahi On Wheels** | Branding project covering YouTube channel backgrounds, logos and cinematic video content. |
 
-These project summaries are based on my resume. Public source-code links or demos will be added when available.
+These project summaries are based on my resume. The hotel reservation prototype now has a browser-based demo with simulated inventory and local booking storage; other source links or demos will be added when available.
 
 ### Current and planned projects
 
