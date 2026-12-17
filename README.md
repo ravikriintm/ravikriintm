@@ -43,9 +43,11 @@ A bilingual sweets-shop website with a fictional product catalog, search, catego
 Small programs covering Java fundamentals, OOP, problem solving and algorithms.
 
 ### Developer portfolio website
-**Built; deployment pending**
+**Built and deployed via GitHub Pages**
 
 A personal website presenting my projects, technical learning and development milestones.
+
+[Open my portfolio website](https://ravikriintm.github.io/ravikriintm/)
 
 ## Exploring open-source code
 
@@ -57,7 +59,7 @@ A personal website presenting my projects, technical learning and development mi
 - [ ] Practice data structures and algorithms
 - [ ] Build and test a full-stack application
 - [ ] Publish original projects with clear documentation
-- [ ] Deploy a personal portfolio website
+- [x] Deploy a personal portfolio website
 
 ---
 
