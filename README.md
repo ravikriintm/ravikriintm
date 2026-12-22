@@ -40,6 +40,13 @@ A bilingual sweets and bakery shop project spanning a web storefront, pickup-ord
 
 [Storefront preview](https://keen-praline-a01a44.netlify.app/) · [Portfolio demo](https://ravikriintm.github.io/ravikriintm/projects/kanha-sweets/) · [Project source (private repository)](https://github.com/ravikriintm/kanha-sweets).
 
+### Lady Era — MERN fashion storefront
+**Deployed educational prototype · automated CI verified**
+
+A fictional fashion e-commerce application with catalogue search and filtering, product comparison, wishlist, account authentication, simulated checkout, inventory/coupon transactions and order tracking. React, Node.js, Express, MongoDB, Mongoose, JWT cookies, Playwright and GitHub Actions. Deployed and tested as a portfolio demonstration; no real payments or fulfilment.
+
+[Storefront demo](https://lady-era.rustdactyl.tech/) · [Project source (private repository)](https://github.com/ravikriintm/lady-era).
+
 ### Java programming practice
 **Learning**
 
