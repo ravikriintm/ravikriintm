@@ -33,10 +33,12 @@ These projects are represented here by newly built educational prototypes, not v
 
 ### Current and planned projects
 
-### Kanha Sweets — Full-stack web application
-**Frontend demo built**
+### Kanha Sweets — Full-stack web and Android application
+**Hosted prototype and Android app developed · testing in progress**
 
-A bilingual sweets-shop website with a fictional product catalog, search, category filters, cart and local order preview. [Live demo](https://ravikriintm.github.io/ravikriintm/projects/kanha-sweets/) · [Source code](docs/projects/kanha-sweets/index.html). A production backend is planned.
+A bilingual sweets and bakery shop project spanning a web storefront, pickup-order workflow, catalogue and stock management, order tracking, owner/staff dashboards, cake bookings and a React Native/Expo Android customer app. The hosted edition uses a worker API and SQLite-compatible D1 storage; a separate local Node.js/SQLite edition is available. Automated tests cover core business and mobile logic. Real inventory and physical-device testing remain pending.
+
+[Storefront preview](https://keen-praline-a01a44.netlify.app/) · [Portfolio demo](https://ravikriintm.github.io/ravikriintm/projects/kanha-sweets/) · [Project source (private repository)](https://github.com/ravikriintm/kanha-sweets).
 
 ### Java programming practice
 **Learning**
@@ -58,7 +60,7 @@ A personal website presenting my projects, technical learning and development mi
 
 - [ ] Strengthen Java and object-oriented programming
 - [ ] Practice data structures and algorithms
-- [ ] Build and test a full-stack application
+- [x] Build and test a full-stack prototype
 - [ ] Publish original projects with clear documentation
 - [x] Deploy a personal portfolio website
 
